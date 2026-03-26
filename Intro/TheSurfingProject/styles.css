@@ -1,0 +1,49 @@
+header{
+    background-color: aquamarine;
+}
+
+body{
+    background-color: #ececec;
+}
+
+header{
+    background-color: #ececec;
+}
+
+footer{
+    background-color: #ececec;
+}
+
+.mycol{
+    border: 2px solid blue;
+}
+
+.myrow{
+    border: 2px solid red;
+}
+
+.greybg{
+    background-color: rgb(231, 231, 231);
+}
+
+.icons{
+    height: 60px;
+}
+
+#blk1{
+    height: 400px;
+    background-color: beige;
+    color: aliceblue;
+    text-shadow: 2px 2px 2px black;
+    background-size: cover;
+}
+
+.row{
+    margin:0px;
+}
+
+.col{
+    margin:0px;
+    padding:5px;
+}
+

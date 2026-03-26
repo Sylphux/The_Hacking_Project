@@ -1,0 +1,17 @@
+<html>
+  <head>
+    <title>Editer un potin</title>
+  </head>
+  <body>
+    <h1>Edite ton potin !</h1>
+    <a>Potin actuel : <br><%= potin[:author]%> a dit '<%= potin[:content]%>'</a>
+    <br>
+    <p>Modifier le potin :</p>
+    <form action='/gossips/edit/' method='POST'>
+      Changer le nom pour : <input type='text' name='gossip_author'/><br/>
+      Changer le potin pour : <input type='text' name='gossip_content'/><br/>
+      Potin numéro : <input type='text' name='potin_index' value='<%= n%>'/><br/>
+      <input type='submit'/>
+    </form>
+  </body>
+</html>

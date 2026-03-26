@@ -1,0 +1,26 @@
+<html>
+  <head>
+    <title>The Gossip Project</title>
+  </head>
+  <body>
+    <h1>Mon super site de gossip, depuis le dossier views !</h1>
+    <h2>Gossips : </h2>
+
+
+
+    <% i = 1%>
+    <% gossips.each do |gossip| %>
+      <p>
+        <h4><%= i %>. <%= gossip.author %></h4>
+        <%= gossip.content %> 
+        <br><a href="/gossip/<%= i%>">Page du potin <%= i%></a>
+      </p>
+      <% i += 1%>
+    <% end %>
+
+
+
+
+    <a href="/gossips/new/">New gossip</a>
+  </body>
+</html>

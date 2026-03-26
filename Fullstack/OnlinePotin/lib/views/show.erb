@@ -1,0 +1,16 @@
+<html>
+    <h1>Page potin</h1>
+    <h2>Potin numéro <%= n%></h2>
+    <p>Son auteur : <%= potin[:author] %></p>
+    <p>Son contenu : <%= potin[:content] %></p>
+
+    <br><a href="/gossip/<%= n%>/edit">Editer le potin</a>
+    <br><a href="/">Accueil</a>
+
+    <h2>Ajouter un commentaire</h2>
+    <form action='/gossips/comment/' method='POST'>
+      Ton commentaire anonyme : <input type='text' name='comment'/><br/>
+      Numéro du gossip : <input type='text' name='index' value='<%= n%>'/><br/>
+      <input type='submit'/>
+    </form>
+</html>
